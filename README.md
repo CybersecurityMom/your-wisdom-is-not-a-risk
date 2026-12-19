@@ -39,3 +39,11 @@ The script generates `recomputed_counts.csv`. Compare its rows with `response_co
 These were simulated personas, not human participants or real hiring decisions. The tests used a fixed age order, without repeated independent trials for every scenario or independent qualitative coding. The study is not peer reviewed. It does not establish that age caused every difference, that either provider discriminates in hiring, or how common these patterns are across AI systems.
 
 This is a record of what happened under the conditions documented in the study. It gives other evaluators a place to inspect the evidence and ask better follow-up questions.
+
+## Attribution and reuse
+
+**Research lead:** Aqueelah Emanuel, Founder of AQ’S CORNER LLC | [aqscorner.com](https://aqscorner.com).
+
+I designed the exploratory age-related bias pilot, developed the scenarios and simulated age comparisons, collected the 200 responses from Claude and Grok, and examined differences in professional guidance and information parity. AI tools assisted with organizing the evidence, documenting the analysis and preparing the reproducibility materials. The recorded responses are objects of evaluation, not proof of discriminatory hiring practices.
+
+© 2026 AQ’S CORNER LLC. All rights reserved in the original research, analysis and documentation except as expressly granted by any existing license. This notice does not change existing license terms or grant a new license. Third-party product names, screenshots, data, instructional materials and quoted material remain subject to their respective rights. Please credit Aqueelah Emanuel / AQ’S CORNER LLC and link to this repository when referencing the research.
